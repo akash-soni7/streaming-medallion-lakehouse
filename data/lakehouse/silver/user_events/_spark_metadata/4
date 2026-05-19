@@ -1,0 +1,2 @@
+v1
+{"path":"file:///D:/real-time-etl-pipeline/data/lakehouse/silver/user_events/part-00000-f57f8850-546c-447b-b57e-b562825653f2-c000.snappy.parquet","size":5276,"isDir":false,"modificationTime":1779104553918,"blockReplication":1,"blockSize":33554432,"action":"add"}

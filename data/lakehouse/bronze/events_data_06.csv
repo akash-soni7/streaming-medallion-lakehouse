@@ -1,0 +1,5 @@
+event_id,event_type,user_id,amount,device,timestamp
+401,login,9001,0,mobile,2026-05-19 13:00:00
+402,purchase,9002,799,laptop,2026-05-19 13:01:00
+403,logout,9003,0,tablet,2026-05-19 13:02:00
+405,login,9004,0,tablet,2026-05-18 13:02:00
